@@ -7,7 +7,7 @@ function generateQuestion() {
      const c= a*b;
      const d = a+b;
 
-     const question = `x^2 + ${d}x + ${c}`;
+     const question = `y = x^2 ${d > 0? "+" + d+"x":d<0? d+"x": ""} ${c > 0? "+" + c :c<0? c:""}`;
 
      katex.render(question,
     document.getElementById("question"),
@@ -17,5 +17,16 @@ function generateQuestion() {
 );
 }
 
+function checkAnswer() {
+    let user_answer = String(document.getElementById("answer").value);
 
+    const answer = `y=${a>0? "(x+" + a + ")":a<0? "(x"+ a+")": ""}${b>0? "(x+" + a + ")":b<0? "(x"+ b+")": ""}`
+    if (
+        (answer === user_answer)
+    ){
+        document.getElementById("feedback").textContent = "Correct!";
+    } else {
+        document.getElementById("feedback").textContent = `Incorrect.`;
+    }
+}
 

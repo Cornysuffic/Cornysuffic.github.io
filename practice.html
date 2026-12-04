@@ -34,10 +34,13 @@ src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js">
 -->
 <section>
     <div id="question"></div>
+    <script>generateQuestion();</script>
 
-    <input id="answer" placeholder="Enter answer">
+    <input id="answer" placeholder="Answer in y=(x+a)(x-b)">
 
     <button onclick="checkAnswer()">Check</button>
+
+    <p id="feedback"></p>
 
     <button onclick="generateQuestion()">
     New question
