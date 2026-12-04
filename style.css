@@ -11,6 +11,7 @@
 }
 
 body {
+  font-size:16px;
   margin: 0;
   font-family: system-ui, sans-serif;
   background: var(--bg);
@@ -28,11 +29,9 @@ section,
 footer {
   max-width: 900px;
     margin: auto;
-  padding: 2rem;
 }
 
 header {
-  padding-top: 4rem;
   color: var(--fg);
 }
 
