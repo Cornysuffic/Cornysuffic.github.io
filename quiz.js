@@ -1,6 +1,7 @@
-let a, b, step = 0
 
 function generateQuestion() {
+     let a, b, step = 0 
+
      a= Math.floor(Math.random()*7)-3;
      b= Math.floor(Math.random()*7)-3;
 
@@ -29,4 +30,6 @@ function checkAnswer() {
         document.getElementById("feedback").textContent = `Incorrect.`;
     }
 }
+
+generateQuestion();
 
