@@ -6,6 +6,16 @@
   --accent: #7c7cff;
 }
 
+input {
+  width:30px;
+}
+
+#factorisation {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -29,6 +39,10 @@ section,
 footer {
   max-width: 900px;
     margin: auto;
+}
+
+#feedback {
+  text-align: center;
 }
 
 header {

@@ -15,15 +15,19 @@ function generateQuestion() {
     {
         displayMode: true
     }
-);
+    );
+
+    return { a, b };
 }
 
-function checkAnswer() {
-    let user_answer = String(document.getElementById("answer").value);
+function checkAnswer(a, b) {
+    let answ1 = String(document.getElementById("answer1").value);
+    let answ2 = String(document.getElementById("answer2").value);
 
-    const answer = `y=${a>0? "(x+" + a + ")":a<0? "(x"+ a+")": ""}${b>0? "(x+" + a + ")":b<0? "(x"+ b+")": ""}`
+    const answer1 = `y=${a>0? "x+" + a:a<0? "x"+ a: ""}`;
+    const answer2 = `y=${b>0? "x+" + b:b<0? "x"+ b: ""}`;
     if (
-        (answer === user_answer)
+        (answer1 === answ1 && answer2 === answ2) || (answer1 === answ2 && answer2 === answ1)
     ){
         document.getElementById("feedback").textContent = "Correct!";
     } else {
@@ -31,5 +35,5 @@ function checkAnswer() {
     }
 }
 
-generateQuestion();
+const { a, b } = generateQuestion();
 

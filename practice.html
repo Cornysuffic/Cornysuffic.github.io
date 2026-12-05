@@ -32,21 +32,27 @@ src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js">
   <a href="#Geometry">Geometry</a>
 </nav>
 -->
-<section>
-    <div id="question"></div>
-    <script>generateQuestion();</script>
 
-    <input id="answer" placeholder="Answer in y=(x+a)(x-b)">
+  
+<div id="question"></div>
 
-    <button onclick="checkAnswer()">Check</button>
+<section id="factorisation">
 
-    <p id="feedback"></p>
+    y = (
 
-    <button onclick="generateQuestion()">
-    New question
-</button>
+    <input id="answer1" placeholder="x+a">)(
+
+    <input id="answer2" placeholder="x+b">)
+
+    <button onclick="checkAnswer(a, b)">Check</button>
+
+    <button onclick="const { a,b} = generateQuestion()">
+    New question</button>
     
 </section>
+
+<p id="feedback"></p>
+
   <footer>
     © 2026 Scottish Tutors
   </footer>
