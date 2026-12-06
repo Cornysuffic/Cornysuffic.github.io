@@ -34,3 +34,10 @@
     }
   });
 })();
+
+const el = document.getElementById("question");
+katex.render("\\f\\relax{x} = 25x^2 + 10x + 4 ", /* element */ {"displayMode":true,"leqno":false,"fleqn":false,"throwOnError":true,"errorColor":"#cc0000","strict":"warn","output":"htmlAndMathml","trust":false,"macros":{"\\f":"#1f(#2)"}});
+
+renderMathInElement(el, {
+  delimiters: [{ left: "\\(", right: "\\)", display: false }]
+});
